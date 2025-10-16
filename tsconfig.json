@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2018",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "module": "node16",
+    "moduleResolution": "node16",
+    "types": [
+      "node"
+    ],
+    "baseUrl": "."
+  }
+}

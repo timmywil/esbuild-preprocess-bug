@@ -1,0 +1,22 @@
+{
+  "name": "esbuild-preprocess-bug",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Demonstrates a bug with esbuild-preprocess when building bits-ui",
+  "main": "index.js",
+  "scripts": {
+    "test": "node build.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bits-ui": "^2.11.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.0",
+    "esbuild": "^0.25.11",
+    "esbuild-svelte": "^0.9.3",
+    "svelte-preprocess": "^6.0.3",
+    "typescript": "^5.9.3"
+  }
+}
